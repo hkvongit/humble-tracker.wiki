@@ -21,6 +21,27 @@ window.onerror = (a, b, c, d, e) => {
 ```
 So we can send some data in this format via API.
 
+## API schema
+
+### API to post the logs
+```js
+secretKey: string;
+projectCode: string;
+error: {
+  string: string;
+  type: string;
+  meta: string;
+}
+```
+### DB Table scheme
+errorString
+errorType
+errorMeta
+userIp
+projectCode:
+
+
+
 # References
 - [Window Error Event - MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/error_event)
 - 
