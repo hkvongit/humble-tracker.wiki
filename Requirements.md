@@ -44,5 +44,5 @@ projectCode:
 
 # References
 - [Window Error Event - MDN](https://developer.mozilla.org/en-US/docs/Web/API/Window/error_event)
-- 
+- [Getting client's IP address](https://stackoverflow.com/a/8107922/16939495)
 
